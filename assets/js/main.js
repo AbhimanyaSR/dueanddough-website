@@ -1,5 +1,5 @@
 /* ==========================================================================
-   MyLedger Website Interactive Behavior
+   Due and Dough Website Interactive Behavior
    - Accessible mobile navigation toggle
    - Copy-to-clipboard support email helper
    - Dynamic copyright year
