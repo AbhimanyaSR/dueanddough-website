@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyLedger — Your Money. Your Records. Your Control.</title>
+    <meta
+      name="description"
+      content="MyLedger is a personal finance mobile application for tracking expenses, income, monthly budgets, savings goals, payment reminders, and personal balances."
+    />
+    <meta name="theme-color" content="#6D4AFF" />
+    <meta property="og:title" content="MyLedger — Your Money. Your Records. Your Control." />
+    <meta
+      property="og:description"
+      content="Keep track of expenses, income, monthly budgets, savings goals, recurring transactions, reminders, and borrowed or owed money in one place."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <img
+            class="brand-mark"
+            src="assets/images/favicon.svg"
+            alt="MyLedger logo"
+            width="36"
+            height="36"
+          />
+          <span>MyLedger</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+          aria-label="Toggle navigation menu"
+          data-nav-toggle
+        >
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+
+        <nav class="nav-menu" id="primary-navigation" data-nav-menu aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <span class="eyebrow">Personal Finance Mobile App</span>
+            <p class="hero-tagline">Your Money. Your Records. Your Control.</p>
+            <h1>Simple, organized personal finance records in your pocket.</h1>
+            <p class="lead">
+              MyLedger helps you log daily expenses and income, stay on top of
+              monthly budgets, build savings goals, track recurring bills, and
+              keep clear records of borrowed money and money to receive.
+            </p>
+
+            <div class="btn-group">
+              <a class="btn btn-primary" href="#download">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <polygon points="6 3 20 12 6 21 6 3" />
+                </svg>
+                Google Play — Coming Soon
+              </a>
+              <a class="btn btn-secondary" href="#features">Explore Features</a>
+            </div>
+            <p class="hero-note">
+              Designed for Android devices. Preparing for release on Google Play.
+            </p>
+          </div>
+
+          <div class="phone-preview-wrap" aria-label="Illustrative MyLedger app preview">
+            <div class="phone-card">
+              <div class="phone-topbar">
+                <div>
+                  <span class="phone-greeting">Overview</span>
+                  <span class="phone-title">MyLedger</span>
+                </div>
+                <div class="phone-avatar" aria-hidden="true">ML</div>
+              </div>
+
+              <div class="summary-box">
+                <span class="summary-label">Monthly Balance</span>
+                <div class="summary-amount">$2,480.00</div>
+                <div class="summary-split">
+                  <div>
+                    <span>Income</span>
+                    <strong>+$4,100.00</strong>
+                  </div>
+                  <div>
+                    <span>Expenses</span>
+                    <strong>-$1,620.00</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mini-card">
+                <div class="mini-card-head">
+                  <span>Monthly Budget</span>
+                  <span>64% used</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill"></div>
+                </div>
+              </div>
+
+              <div class="ledger-list">
+                <div class="ledger-row">
+                  <div>
+                    <strong>Groceries</strong>
+                    <small>Expense • Today</small>
+                  </div>
+                  <span class="ledger-val">-$54.20</span>
+                </div>
+                <div class="ledger-row">
+                  <div>
+                    <strong>Emergency Fund</strong>
+                    <small>Savings Goal • Monthly</small>
+                  </div>
+                  <span class="ledger-val positive">+$250.00</span>
+                </div>
+                <div class="ledger-row">
+                  <div>
+                    <strong>Alex — Money to Receive</strong>
+                    <small>Due in 4 days</small>
+                  </div>
+                  <span class="ledger-val positive">$120.00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section surface-lavender" id="features">
+        <div class="container">
+          <div class="section-header section-header-center">
+            <span class="eyebrow">Core Features</span>
+            <h2>Everything you need for clear personal records</h2>
+            <p class="lead">
+              Record and review your everyday finances in one calm, structured
+              workspace without unnecessary complexity.
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 19V5" />
+                  <path d="m5 12 7 7 7-7" />
+                </svg>
+              </div>
+              <h3>Expense Tracking</h3>
+              <p>
+                Log everyday purchases by category, date, and note so you always
+                know where your money goes.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 5v14" />
+                  <path d="m19 12-7-7-7 7" />
+                </svg>
+              </div>
+              <h3>Income Tracking</h3>
+              <p>
+                Record salaries, freelance payments, and other earnings to keep
+                an accurate picture of your cash flow.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+              </div>
+              <h3>Monthly Budgets</h3>
+              <p>
+                Set monthly spending limits across categories and see how much
+                room remains before you overspend.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v5l3 2" />
+                </svg>
+              </div>
+              <h3>Savings Goals</h3>
+              <p>
+                Create dedicated targets for emergencies, trips, or big
+                purchases and follow your progress step by step.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="23 4 23 10 17 10" />
+                  <polyline points="1 20 1 14 7 14" />
+                  <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15" />
+                </svg>
+              </div>
+              <h3>Recurring Transactions</h3>
+              <p>
+                Organize repeating income and bills such as rent, subscriptions,
+                or utilities without re-entering details every cycle.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9" />
+                  <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+                </svg>
+              </div>
+              <h3>Payment Reminders</h3>
+              <p>
+                Keep upcoming bills and due dates visible with timely reminders
+                so regular payments are never forgotten.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="18" y1="20" x2="18" y2="10" />
+                  <line x1="12" y1="20" x2="12" y2="4" />
+                  <line x1="6" y1="20" x2="6" y2="14" />
+                </svg>
+              </div>
+              <h3>Reports &amp; Analytics</h3>
+              <p>
+                Review clear category breakdowns and period summaries to
+                understand spending habits over time.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <line x1="17" y1="11" x2="22" y2="11" />
+                </svg>
+              </div>
+              <h3>Borrowed Money</h3>
+              <p>
+                Keep track of amounts you owe to friends, family, or others with
+                clear repayment records and balances.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <line x1="19" y1="8" x2="19" y2="14" />
+                  <line x1="16" y1="11" x2="22" y2="11" />
+                </svg>
+              </div>
+              <h3>Money to Receive</h3>
+              <p>
+                Record money others owe you, track partial repayments, and stay
+                clear on outstanding balances.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="download">
+        <div class="container split-grid">
+          <div class="info-panel info-panel-accent">
+            <span class="badge-pill">Coming Soon</span>
+            <h2 style="margin-top: 14px;">Get MyLedger on Google Play</h2>
+            <p class="lead">
+              The MyLedger Android application is currently in final preparation
+              and will be available on the Google Play Store soon.
+            </p>
+            <div class="play-badge-box" role="status" aria-label="Google Play availability status: Coming Soon">
+              <svg
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#6D4AFF"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <polygon points="5 3 19 12 5 21 5 3" />
+              </svg>
+              <div class="play-badge-text">
+                <small>Coming Soon on</small>
+                <strong>Google Play Store</strong>
+              </div>
+            </div>
+            <p class="hero-note">
+              No store link is published yet while the release is being prepared.
+            </p>
+          </div>
+
+          <div class="info-panel" id="contact-preview">
+            <span class="eyebrow">Support &amp; Inquiries</span>
+            <h2>Have questions about MyLedger?</h2>
+            <p class="lead">
+              Whether you have feedback about upcoming features, support
+              questions, or privacy and account inquiries, you can reach us
+              directly.
+            </p>
+            <p style="margin-top: 18px; color: var(--text-secondary);">
+              <strong>Support Email:</strong>
+              <a href="mailto:dueanddough.support@gmail.com">dueanddough.support@gmail.com</a>
+            </p>
+            <div class="btn-group">
+              <a class="btn btn-primary" href="contact.html">Go to Contact Page</a>
+              <a class="btn btn-secondary" href="privacy.html">Read Privacy Policy</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a class="brand" href="index.html">
+              <img
+                class="brand-mark"
+                src="assets/images/favicon.svg"
+                alt="MyLedger logo"
+                width="32"
+                height="32"
+              />
+              <span>MyLedger</span>
+            </a>
+            <p>
+              Your Money. Your Records. Your Control. A personal finance record
+              keeper built for clarity.
+            </p>
+          </div>
+
+          <ul class="footer-nav" aria-label="Footer navigation">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms and Conditions</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; <span data-current-year>2026</span> MyLedger. All rights reserved.</span>
+          <span>Google Play Store — Coming Soon</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

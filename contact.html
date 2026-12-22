@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact — MyLedger</title>
+    <meta
+      name="description"
+      content="Contact information and support email for MyLedger personal finance mobile application."
+    />
+    <meta name="theme-color" content="#6D4AFF" />
+    <meta property="og:title" content="Contact — MyLedger" />
+    <meta
+      property="og:description"
+      content="Get in touch with MyLedger support for general questions, feedback, or account deletion requests."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <img
+            class="brand-mark"
+            src="assets/images/favicon.svg"
+            alt="MyLedger logo"
+            width="36"
+            height="36"
+          />
+          <span>MyLedger</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+          aria-label="Toggle navigation menu"
+          data-nav-toggle
+        >
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+
+        <nav class="nav-menu" id="primary-navigation" data-nav-menu aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">Support</span>
+          <h1>Contact MyLedger</h1>
+          <p class="lead">
+            Reach out for application support, feature feedback, or account and
+            privacy inquiries.
+          </p>
+        </div>
+      </section>
+
+      <section class="prose-layout">
+        <div class="container">
+          <div class="contact-grid">
+            <div class="contact-card">
+              <span class="eyebrow">Support Email</span>
+              <h2>Direct Email Support</h2>
+              <p style="color: var(--text-secondary);">
+                Send us an email anytime and we will review your message as soon
+                as possible.
+              </p>
+
+              <div class="email-chip-row">
+                <span class="email-display">dueanddough.support@gmail.com</span>
+                <button
+                  class="btn btn-secondary"
+                  type="button"
+                  data-copy-email="dueanddough.support@gmail.com"
+                  data-feedback-target="copy-feedback-msg"
+                >
+                  Copy Email
+                </button>
+              </div>
+              <div
+                class="copy-feedback"
+                id="copy-feedback-msg"
+                aria-live="polite"
+              ></div>
+
+              <div class="btn-group" style="margin-top: 16px;">
+                <a class="btn btn-primary" href="mailto:dueanddough.support@gmail.com">
+                  Email Support
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <span class="eyebrow">Application Details</span>
+              <h2>About the App</h2>
+              <p style="color: var(--text-secondary); margin-bottom: 14px;">
+                <strong>App Name:</strong> MyLedger<br />
+                <strong>Tagline:</strong> Your Money. Your Records. Your Control.<br />
+                <strong>Platform:</strong> Android (Google Play Store — Coming Soon)
+              </p>
+              <p style="color: var(--text-secondary); margin: 0;">
+                When writing for account support or deletion requests, please
+                include the email address associated with your MyLedger sign-in
+                so we can locate your request accurately.
+              </p>
+            </div>
+          </div>
+
+          <div class="prose-card" style="max-width: 100%;">
+            <div class="prose-section">
+              <h2>Helpful Links</h2>
+              <p>
+                Looking for information about how your records are stored or how
+                the app works? Review our documentation pages:
+              </p>
+              <ul>
+                <li><a href="index.html">Home &amp; Feature Overview</a></li>
+                <li><a href="privacy.html">Privacy Policy</a> (Google Sign-In, Supabase storage, and account deletion)</li>
+                <li><a href="terms.html">Terms and Conditions</a> (Account usage and responsibilities)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a class="brand" href="index.html">
+              <img
+                class="brand-mark"
+                src="assets/images/favicon.svg"
+                alt="MyLedger logo"
+                width="32"
+                height="32"
+              />
+              <span>MyLedger</span>
+            </a>
+            <p>
+              Your Money. Your Records. Your Control. A personal finance record
+              keeper built for clarity.
+            </p>
+          </div>
+
+          <ul class="footer-nav" aria-label="Footer navigation">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms and Conditions</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; <span data-current-year>2026</span> MyLedger. All rights reserved.</span>
+          <span>Google Play Store — Coming Soon</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
